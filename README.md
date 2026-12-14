@@ -72,4 +72,4 @@ tests/      programmes de test et script de comparaison avec la JVM
 docs/       rapport du projet
 ```
 
-Le fonctionnement interne, les choix de conception et les limites sont décrits dans [docs/rapport.md](docs/rapport.md).
+Le fonctionnement interne, les choix de conception et les limites sont décrits dans [docs/rapport/rapport.pdf](docs/rapport/rapport.pdf).
